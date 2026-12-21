@@ -63,6 +63,9 @@
 
     --border: #e5e7eb;
     --bg2: #f9fafb;
+
+
+
 }
 
 * {
@@ -1376,7 +1379,7 @@ ul.page_listview_area li a:hover {
     display: block;
 }
 
-.features ul li a {
+.features ul li div.icon-play-button {
     font-size: 30px;
     position: absolute;
     color: var(--primary);
@@ -1393,7 +1396,7 @@ ul.page_listview_area li a:hover {
     cursor: pointer;
 }
 
-.fet-caption:hover a {
+.fet-caption:hover div.icon-play-button {
     opacity: 1;
     visibility: visible;
 }
